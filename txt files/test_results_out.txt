@@ -1,0 +1,14 @@
+Class Names: ['Deep_Brown', 'Deep_Intense', 'Dusky', 'Fair', 'Wheatish']
+Loading model from D:\ML_Project\best_max_acc_model.keras...
+Model loaded successfully.
+
+--- Predictions ---
+Image: Black_Face.png  | Predicted: Deep_Intense    | Confidence: 90.12%
+    Top 2: 1. Deep_Intense (90.12%) 2. Deep_Brown (9.80%)
+------------------------------------------------------------
+Image: RAJINI.webp     | Predicted: Deep_Brown      | Confidence: 93.37%
+    Top 2: 1. Deep_Brown (93.37%) 2. Deep_Intense (5.66%)
+------------------------------------------------------------
+Image: face.jpg        | Predicted: Deep_Intense    | Confidence: 41.82%
+    Top 2: 1. Deep_Intense (41.82%) 2. Deep_Brown (35.43%)
+------------------------------------------------------------

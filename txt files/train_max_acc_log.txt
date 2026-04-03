@@ -1,0 +1,26 @@
+[2026-02-28 10:36:39] Starting MAX ACCURACY training script...
+[2026-02-28 10:36:39] Loading datasets...
+[2026-02-28 10:36:40] Classes: ['Deep_Brown', 'Deep_Intense', 'Dusky', 'Fair', 'Wheatish']
+[2026-02-28 10:36:40] Initializing EfficientNetB3 base model...
+[2026-02-28 10:36:43] --- PHASE 1: Training Head (Frozen Base) ---
+[2026-02-28 10:49:24] Epoch 1 - loss: 1.7510 - acc: 0.3671 - val_loss: 1.2483 - val_acc: 0.4458
+[2026-02-28 10:55:52] Epoch 2 - loss: 1.4455 - acc: 0.4110 - val_loss: 1.2054 - val_acc: 0.4593
+[2026-02-28 11:02:26] Epoch 3 - loss: 1.3768 - acc: 0.4191 - val_loss: 1.1447 - val_acc: 0.4943
+[2026-02-28 11:08:51] Epoch 4 - loss: 1.3529 - acc: 0.4267 - val_loss: 1.1249 - val_acc: 0.4843
+[2026-02-28 11:25:08] Epoch 5 - loss: 1.3468 - acc: 0.4282 - val_loss: 1.1303 - val_acc: 0.4825
+[2026-02-28 11:25:09] --- PHASE 2: Fine-Tuning (Unfrozen Base, Frozen BN) ---
+[2026-02-28 11:57:14] Epoch 1 - loss: 0.9063 - acc: 0.6078 - val_loss: 0.6698 - val_acc: 0.7175
+[2026-02-28 12:16:44] Epoch 2 - loss: 0.7057 - acc: 0.7030 - val_loss: 0.5706 - val_acc: 0.7601
+[2026-02-28 12:35:30] Epoch 3 - loss: 0.6440 - acc: 0.7307 - val_loss: 0.4951 - val_acc: 0.7795
+[2026-02-28 12:54:41] Epoch 4 - loss: 0.6065 - acc: 0.7454 - val_loss: 0.9034 - val_acc: 0.6127
+[2026-02-28 13:32:01] Epoch 5 - loss: 0.5745 - acc: 0.7602 - val_loss: 0.5517 - val_acc: 0.7411
+[2026-02-28 13:55:13] Epoch 6 - loss: 0.4806 - acc: 0.8051 - val_loss: 0.4154 - val_acc: 0.8356
+[2026-02-28 14:15:42] Epoch 7 - loss: 0.4562 - acc: 0.8117 - val_loss: 0.3956 - val_acc: 0.8359
+[2026-02-28 14:36:02] Epoch 8 - loss: 0.4497 - acc: 0.8172 - val_loss: 0.4047 - val_acc: 0.8363
+[2026-02-28 15:03:13] Epoch 9 - loss: 0.4391 - acc: 0.8200 - val_loss: 0.3914 - val_acc: 0.8397
+[2026-02-28 15:24:27] Epoch 10 - loss: 0.4249 - acc: 0.8275 - val_loss: 0.4321 - val_acc: 0.8183
+[2026-02-28 15:44:59] Epoch 11 - loss: 0.4128 - acc: 0.8306 - val_loss: 0.4366 - val_acc: 0.8228
+[2026-02-28 16:08:26] Epoch 12 - loss: 0.3971 - acc: 0.8430 - val_loss: 0.3947 - val_acc: 0.8356
+[2026-02-28 16:29:31] Epoch 13 - loss: 0.3849 - acc: 0.8466 - val_loss: 0.3915 - val_acc: 0.8387
+[2026-02-28 16:49:09] Epoch 14 - loss: 0.3834 - acc: 0.8471 - val_loss: 0.3923 - val_acc: 0.8390
+[2026-02-28 16:49:10] Training Completed Successfully. Check 'best_max_acc_model.keras' for best weights.
